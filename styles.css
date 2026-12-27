@@ -11,3 +11,108 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var
 .contact-section{background:var(--accent);color:#211c29;padding:85px 0 90px}.contact-inner .section-index{color:#62566e}.contact-inner .section-index span{color:#40344d}.contact-section .eyebrow{margin-top:55px;color:#655773}.contact-inner h2{font-size:clamp(48px,6vw,76px);margin:17px 0}.contact-inner h2 em{color:#655773}.contact-copy{font-size:13px;color:#554b60;max-width:420px}.contact-links{display:flex;align-items:end;justify-content:space-between;gap:30px;border-top:1px solid #a795ba;margin-top:45px;padding-top:22px}.contact-email{font:600 clamp(16px,2.3vw,24px) "Manrope",sans-serif;letter-spacing:-.04em}.contact-email span{font-size:16px;margin-left:12px}.social-placeholders{display:flex;gap:20px;color:#61566e;font-size:8px}.site-footer{min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#827d89}.site-footer .wordmark{color:#d7d1df}.site-footer>span,.site-footer>a:last-child{font-size:8px}
 @media(max-width:800px){.section-wrap,.site-header{width:min(100% - 40px,var(--max))}.hero{grid-template-columns:1fr;gap:38px;padding-top:58px;min-height:0}.hero-copy{order:1}.hero-visual{order:0;justify-self:center;width:min(75%,360px);padding-right:12px}.hero h1{font-size:clamp(43px,9vw,65px)}.hero-meta{margin-top:42px}.about-grid,.approach-grid{grid-template-columns:1fr;gap:35px}.section-heading-row{align-items:start;flex-direction:column}.skill-grid{grid-template-columns:1fr 1fr}.project-feature{grid-template-columns:1fr}.project-art{min-height:320px}.project-info{min-height:400px}.content-section{padding-top:82px;padding-bottom:82px}.contact-links{align-items:start;flex-direction:column}.contact-section{padding:70px 0}.visual-note{right:-17px}.ticker-track{justify-content:flex-start;gap:25px}}
 @media(max-width:560px){.section-wrap,.site-header{width:calc(100% - 36px)}.site-header{height:70px}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:1px solid var(--line);background:none;padding:10px}.menu-toggle span{display:block;width:18px;height:1px;background:#eee}.site-nav{display:none;position:absolute;top:69px;left:0;right:0;padding:20px;background:#17171d;border:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}.site-nav.open{display:flex}.nav-contact{text-align:center}.hero{padding-top:40px;padding-bottom:55px}.hero-visual{width:min(78%,310px)}.hero h1{font-size:clamp(39px,11vw,54px);margin:21px 0}.hero-intro{font-size:14px}.hero-actions{gap:18px;flex-wrap:wrap}.hero-meta{gap:26px;flex-wrap:wrap}.hero-meta div{font-size:10px}.visual-note{right:-22px;padding:10px 12px}.ticker-track{font-size:9px;padding:15px}.content-section{padding-top:68px;padding-bottom:68px}.about-grid{margin-top:28px}.about-grid h2,.approach-grid h2,.section-heading-row h2{font-size:42px}.about-body .lead{font-size:18px}.about-facts{gap:15px;flex-wrap:wrap}.about-facts div{font-size:10px}.skill-grid{grid-template-columns:1fr}.skill-card{min-height:0;padding:23px}.skill-card p{min-height:0}.section-heading-row{margin:28px 0}.project-art{min-height:280px}.project-info{padding:24px;min-height:0}.project-info h3{margin-top:25px}.project-footer{align-items:flex-start;flex-direction:column}.coming-soon{align-items:flex-start;flex-wrap:wrap;gap:8px 15px}.coming-soon p{width:100%;order:2}.coming-soon .plus{position:absolute;right:35px}.approach-grid{margin-top:30px}.contact-inner h2{font-size:47px}.social-placeholders{flex-wrap:wrap}.site-footer{padding:20px 0;flex-wrap:wrap}.site-footer>span{order:3;width:100%}}
+
+
+
+.technology-orbit {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  height: 310px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  perspective: 900px;
+  overflow: visible;
+}
+
+/* Tilted orbital ring */
+.orbit-halo {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border: 1px solid #b99bdc77;
+  border-radius: 50%;
+  transform: rotateX(68deg);
+}
+
+/* The tilted plane */
+.orbit-track {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  transform-style: preserve-3d;
+  transform: rotateX(68deg);
+}
+
+/* Each logo gets its own orbit animation */
+.orbit-item {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  animation: orbit-around 12s linear infinite;
+}
+
+.orbit-item:nth-child(2) {
+  animation-delay: -4s;
+}
+
+.orbit-item:nth-child(3) {
+  animation-delay: -8s;
+}
+
+.tech-logo {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  padding: 12px;
+  left: -33px;
+  top: -33px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #292331, #17151d);
+  border: 1px solid #a98acb99;
+  border-radius: 17px;
+  box-shadow: 0 10px 30px #0009;
+  animation: logo-face 12s linear infinite;
+}
+
+.orbit-item:nth-child(2) .tech-logo {
+  animation-delay: -4s;
+}
+
+.orbit-item:nth-child(3) .tech-logo {
+  animation-delay: -8s;
+}
+
+.tech-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+@keyframes orbit-around {
+  from {
+    transform: rotateZ(0deg) translateY(-150px);
+  }
+  to {
+    transform: rotateZ(360deg) translateY(-150px);
+  }
+}
+
+@keyframes logo-face {
+  from {
+    transform: rotateZ(0deg) rotateX(-68deg);
+  }
+  to {
+    transform: rotateZ(-360deg) rotateX(-68deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-item,
+  .tech-logo {
+    animation: none;
+  }
+}
