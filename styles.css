@@ -356,7 +356,6 @@ a {
    Static ticker — spacing only
 ======================================== */
 
-
 .ticker {
     width: min(var(--max), calc(100% - 64px));
     max-width: var(--max);
@@ -388,28 +387,6 @@ a {
     font-size: 15px;
 }
 
-@media (max-width: 800px) {
-    .ticker {
-        width: calc(100% - 40px);
-    }
-
-    .ticker-track {
-        justify-content: flex-start;
-        gap: 25px;
-    }
-}
-
-@media (max-width: 560px) {
-    .ticker {
-        width: calc(100% - 36px);
-    }
-
-    .ticker-track {
-        gap: 18px;
-        padding: 15px 12px;
-        font-size: 9px;
-    }
-}
 
 /* ========================================
    06. GENERAL CONTENT SECTIONS
@@ -573,7 +550,185 @@ a {
 
 
 /* ========================================
-   09. PROJECT SECTION
+   09. TECHNOLOGY ORBIT
+======================================== */
+
+.technology-orbit {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 1.5 / 1;
+    margin: auto;
+    display: grid;
+    place-items: center;
+    perspective: 1000px;
+    overflow: visible;
+}
+
+/* Responsive orbital ring */
+.orbit-halo {
+    width: 83%;
+    height: 119%;
+    border: 1px solid #b99bdc77;
+    border-radius: 50%;
+    transform: rotateX(70deg);
+}
+
+/* The tilted plane */
+.orbit-track {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    left: 50%;
+    top: 50%;
+    transform-style: preserve-3d;
+    transform: rotateX(70deg);
+}
+
+/* Each logo gets its own orbit animation */
+.orbit-item {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    animation: orbit-around 30s linear infinite;
+}
+
+.orbit-item:nth-child(2) {
+    animation-delay: -5s;
+}
+
+.orbit-item:nth-child(3) {
+    animation-delay: -10s;
+}
+
+.orbit-item:nth-child(4) {
+    animation-delay: -15s;
+}
+
+.orbit-item:nth-child(5) {
+    animation-delay: -20s;
+}
+
+.orbit-item:nth-child(6) {
+    animation-delay: -25s;
+}
+
+.tech-logo {
+    position: absolute;
+    width: 76px;
+    height: 90px;
+    padding: 10px 8px;
+    left: -38px;
+    top: -45px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    background: linear-gradient(145deg, #292331, #17151d);
+    border: 1px solid #a98acb99;
+    border-radius: 17px;
+    box-shadow: 0 10px 30px #0009;
+
+    animation: logo-face 30s linear infinite;
+}
+
+.orbit-item:nth-child(2) .tech-logo {
+    animation-delay: -5s;
+}
+
+.orbit-item:nth-child(3) .tech-logo {
+    animation-delay: -10s;
+}
+
+.orbit-item:nth-child(4) .tech-logo {
+    animation-delay: -15s;
+}
+
+.orbit-item:nth-child(5) .tech-logo {
+    animation-delay: -20s;
+}
+
+.orbit-item:nth-child(6) .tech-logo {
+    animation-delay: -25s;
+}
+
+.tech-logo img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    display: block;
+}
+
+.tech-name {
+    display: inline-block;
+    padding: 3px 7px;
+
+    color: #c8b5e8;
+    font: 8px "DM Mono", monospace;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+    text-align: center;
+
+    background: #17151d;
+    border: 1px solid #a98acb77;
+    border-radius: 5px;
+
+    pointer-events: none;
+}
+
+.orbit-item:nth-child(2) .tech-name {
+    animation-delay: -5s;
+}
+
+.orbit-item:nth-child(3) .tech-name {
+    animation-delay: -10s;
+}
+
+.orbit-item:nth-child(4) .tech-name {
+    animation-delay: -15s;
+}
+
+.orbit-item:nth-child(5) .tech-name {
+    animation-delay: -20s;
+}
+
+.orbit-item:nth-child(6) .tech-name {
+    animation-delay: -25s;
+}
+
+@keyframes orbit-around {
+    from {
+        transform: rotateZ(0deg) translateY(-460px);
+    }
+    to {
+        transform: rotateZ(360deg) translateY(-460px);
+    }
+}
+
+@keyframes logo-face {
+    from {
+        transform: rotateZ(0deg) rotateX(-68deg);
+    }
+    to {
+        transform: rotateZ(-360deg) rotateX(-68deg);
+    }
+}
+
+@keyframes label-face {
+    from {
+        transform: translateX(-50%) rotateZ(0deg) rotateX(-70deg);
+    }
+    to {
+        transform: translateX(-50%) rotateZ(-360deg) rotateX(-70deg);
+    }
+}
+
+
+/* ========================================
+   10. PROJECT SECTION
 ======================================== */
 
 .project-feature {
@@ -803,7 +958,7 @@ a {
 
 
 /* ========================================
-   10. APPROACH SECTION
+   11. APPROACH SECTION
 ======================================== */
 
 .approach-grid {
@@ -849,7 +1004,7 @@ a {
 
 
 /* ========================================
-   11. CONTACT SECTION
+   12. CONTACT SECTION
 ======================================== */
 
 .contact-section {
@@ -915,7 +1070,7 @@ a {
 
 
 /* ========================================
-   12. FOOTER
+   13. FOOTER
 ======================================== */
 
 .site-footer {
@@ -938,7 +1093,7 @@ a {
 
 
 /* ========================================
-   13. TABLET RESPONSIVE
+   14. TABLET RESPONSIVE
 ======================================== */
 
 @media (max-width: 800px) {
@@ -1019,6 +1174,15 @@ a {
         right: -17px;
     }
 
+    .ticker {
+        width: calc(100% - 40px);
+    }
+
+    .ticker-track {
+        justify-content: flex-start;
+        gap: 25px;
+    }
+
     .ticker-track {
         justify-content: flex-start;
         gap: 25px;
@@ -1027,7 +1191,7 @@ a {
 
 
 /* ========================================
-   14. MOBILE RESPONSIVE
+   15. MOBILE RESPONSIVE
 ======================================== */
 
 @media (max-width: 560px) {
@@ -1114,6 +1278,16 @@ a {
     .visual-note {
         right: -22px;
         padding: 10px 12px;
+    }
+
+    .ticker {
+        width: calc(100% - 36px);
+    }
+
+    .ticker-track {
+        gap: 18px;
+        padding: 15px 12px;
+        font-size: 9px;
     }
 
     .ticker-track {
@@ -1224,132 +1398,14 @@ a {
 }
 
 
-
-.technology-orbit {
-  position: relative;
-  width: 100%;
-  max-width: 100%;
-  aspect-ratio: 1.5 / 1;
-  margin: auto;
-  display: grid;
-  place-items: center;
-  perspective: 1000px;
-  overflow: visible;
-}
-
-/* Responsive orbital ring */
-.orbit-halo {
-  width: 83%;
-  height: 119%;
-  border: 1px solid #b99bdc77;
-  border-radius: 50%;
-  transform: rotateX(70deg);
-}
-/* The tilted plane */
-.orbit-track {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  left: 50%;
-  top: 50%;
-  transform-style: preserve-3d;
-  transform: rotateX(70deg);
-}
-/* Each logo gets its own orbit animation */
-.orbit-item {
-  position: absolute;
-  inset: 0;
-  transform-style: preserve-3d;
-  animation: orbit-around 30s linear infinite;
-}
-
-.orbit-item:nth-child(2) {
-  animation-delay: -5s;
-}
-
-.orbit-item:nth-child(3) {
-  animation-delay: -10s;
-}
-
-.orbit-item:nth-child(4) {
-  animation-delay: -15s;
-}
-
-.orbit-item:nth-child(5) {
-  animation-delay: -20s;
-}
-
-.orbit-item:nth-child(6) {
-  animation-delay: -25s;
-}
-
-
-
-.tech-logo {
-  position: absolute;
-  width: 66px;
-  height: 66px;
-  padding: 12px;
-  left: -33px;
-  top: -33px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(145deg, #292331, #17151d);
-  border: 1px solid #a98acb99;
-  border-radius: 17px;
-  box-shadow: 0 10px 30px #0009;
-  animation: logo-face 30s linear infinite;
-}
-
-.orbit-item:nth-child(2) .tech-logo {
-  animation-delay: -5s;
-}
-
-.orbit-item:nth-child(3) .tech-logo {
-  animation-delay: -10s;
-}
-
-.orbit-item:nth-child(4) .tech-logo {
-  animation-delay: -15s;
-}
-
-.orbit-item:nth-child(5) .tech-logo {
-  animation-delay: -20s;
-}
-
-.orbit-item:nth-child(6) .tech-logo {
-  animation-delay: -25s;
-}
-
-
-.tech-logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-}
-
-@keyframes orbit-around {
-  from {
-    transform: rotateZ(0deg) translateY(-460px);
-  }
-  to {
-    transform: rotateZ(360deg) translateY(-460px);
-  }
-}
-
-@keyframes logo-face {
-  from {
-    transform: rotateZ(0deg) rotateX(-68deg);
-  }
-  to {
-    transform: rotateZ(-360deg) rotateX(-68deg);
-  }
-}
+/* ========================================
+   16. REDUCED MOTION
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
-  .orbit-item,
-  .tech-logo {
-    animation: none;
-  }
+    .orbit-item,
+    .tech-logo,
+    .tech-name {
+        animation: none;
+    }
 }
