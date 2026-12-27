@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="Personal portfolio and project profile.">
+  <title>Your Name — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Back to top"><span class="mark">Y.</span><span>PORTFOLIO</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-contact">Get in touch <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="eyebrow-line"></span></p>
+          <h1>Building useful things<br>with <em>curiosity</em> and care.</h1>
+          <p class="hero-intro">Hello, I'm <strong>Your Name</strong> — an aspiring technology professional interested in practical problem-solving, thoughtful design, and building systems that make everyday work better.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#projects">Explore my work <span>↘</span></a>
+            <a class="text-link" href="#contact">Contact me <span>↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-label">BASED IN</span><span>Philippines</span></div>
+            <div><span class="meta-label">FOCUS</span><span>Technology · Problem-solving</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Professional portrait">
+            <div class="portrait-caption"><span>PERSONAL PROFILE</span><span>01 / 04</span></div>
+          </div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-note"><span class="note-cross">✳</span><span>LEARN<br>BUILD<br>IMPROVE</span></div>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Areas of interest">
+        <div class="ticker-track"><span>TECHNOLOGY</span><b>✳</b><span>CREATIVE THINKING</span><b>✳</b><span>CONTINUOUS LEARNING</span><b>✳</b><span>PROBLEM SOLVING</span><b>✳</b><span>TECHNOLOGY</span><b>✳</b><span>CREATIVE THINKING</span><b>✳</b></div>
+      </div>
+
+      <section id="about" class="content-section section-wrap">
+        <div class="section-index">01 <span>—</span> ABOUT</div>
+        <div class="about-grid">
+          <h2>A little about<br><em>who I am.</em></h2>
+          <div class="about-body">
+            <p class="lead">I enjoy learning how technology works and turning ideas into practical projects.</p>
+            <p>My experience includes working with microcontrollers, sensors, and an automated environmental-control project for oyster mushroom cultivation. I like understanding a problem, breaking it into manageable parts, and improving a solution through testing.</p>
+            <p>I'm currently building my professional portfolio and looking for an opportunity where I can contribute, learn from a team, and continue developing my skills.</p>
+            <div class="about-facts">
+              <div><span class="fact-number">01</span><span>Curious by nature</span></div>
+              <div><span class="fact-number">02</span><span>Hands-on learner</span></div>
+              <div><span class="fact-number">03</span><span>Focused on growth</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="content-section section-wrap skills-section">
+        <div class="section-index">02 <span>—</span> SKILLS & INTERESTS</div>
+        <div class="section-heading-row"><h2>Tools I work with<br><em>and explore.</em></h2><p>Areas connected to my hands-on project work. This section can be updated as my experience grows.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="card-number">01 / HARDWARE</span><div class="skill-icon">⌁</div><h3>Embedded systems</h3><p>Microcontrollers, sensor integration, basic control logic, and hardware prototyping.</p><div class="tags"><span>ESP32</span><span>Arduino</span><span>I²C / SPI</span></div></article>
+          <article class="skill-card"><span class="card-number">02 / SENSING</span><div class="skill-icon">◉</div><h3>Monitoring & control</h3><p>Reading environmental data and using threshold-based automation to control devices.</p><div class="tags"><span>Temperature</span><span>Humidity</span><span>Relays</span></div></article>
+          <article class="skill-card"><span class="card-number">03 / SOFTWARE</span><div class="skill-icon">⌘</div><h3>Digital tools</h3><p>Developing technical documentation, organizing project data, and exploring web technologies.</p><div class="tags"><span>Documentation</span><span>Data logging</span><span>Web basics</span></div></article>
+        </div>
+      </section>
+
+      <section id="projects" class="content-section section-wrap projects-section">
+        <div class="section-index">03 <span>—</span> SELECTED PROJECTS</div>
+        <div class="section-heading-row"><h2>Work in<br><em>progress.</em></h2><p>A first look at selected work. Repository links and additional projects can be added here later.</p></div>
+        <article class="project-feature">
+          <div class="project-art">
+            <div class="device-illustration"><div class="device-screen"><span>ENVIRONMENT</span><strong>26.4°</strong><small>TEMP / RH MONITOR</small><div class="screen-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="device-led"></div><div class="device-label">ESP32 CONTROL UNIT</div></div>
+            <span class="art-caption">PROJECT STUDY / 001</span>
+          </div>
+          <div class="project-info">
+            <div class="project-topline"><span>ACADEMIC / ENGINEERING PROJECT</span><span>01</span></div>
+            <h3>Automated Environmental Control System</h3>
+            <p class="project-summary">A prototype designed to monitor and regulate temperature and relative humidity for oyster mushroom cultivation.</p>
+            <div class="project-details">
+              <div><span>ROLE</span><strong>Research & prototype development</strong></div>
+              <div><span>CORE COMPONENTS</span><strong>ESP32 · SHT31 · Relay modules · Humidifier · Fan</strong></div>
+              <div><span>KEY FOCUS</span><strong>Environmental monitoring, automation, and data logging</strong></div>
+            </div>
+            <div class="project-footer"><span class="project-status"><i></i> IN DEVELOPMENT</span><span class="repo-placeholder">REPOSITORY LINK TO BE ADDED</span></div>
+          </div>
+        </article>
+        <div class="coming-soon"><span>MORE PROJECTS</span><p>Additional projects and GitHub repositories will appear here soon.</p><span class="plus">＋</span></div>
+      </section>
+
+      <section class="content-section section-wrap approach-section">
+        <div class="section-index">04 <span>—</span> HOW I WORK</div>
+        <div class="approach-grid">
+          <h2>Good work starts<br>with <em>good questions.</em></h2>
+          <div class="approach-steps">
+            <div><span>01</span><div><h3>Understand</h3><p>Clarify the goal, constraints, and needs before choosing a solution.</p></div></div>
+            <div><span>02</span><div><h3>Build</h3><p>Turn the idea into a practical first version and document the process.</p></div></div>
+            <div><span>03</span><div><h3>Improve</h3><p>Test, learn from the results, and make thoughtful improvements.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="section-wrap contact-inner">
+          <div class="section-index">05 <span>—</span> CONTACT</div>
+          <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+          <h2>Let's make<br><em>something meaningful.</em></h2>
+          <p class="contact-copy">I'm interested in entry-level opportunities, internships, and opportunities to grow with a team.</p>
+          <div class="contact-links">
+            <a href="mailto:your.email@example.com" class="contact-email">your.email@example.com <span>↗</span></a>
+            <div class="social-placeholders"><span>LINKEDIN / ADD LINK</span><span>GITHUB / ADD LINK</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap"><a class="wordmark" href="#top"><span class="mark">Y.</span><span>PORTFOLIO</span></a><span>DESIGNED TO GROW WITH ME · <span id="year"></span></span><a href="#top">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>
